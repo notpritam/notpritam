@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-69_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 69 days"> <img src="https://img.shields.io/badge/longest_streak-69_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 69 days"> <img src="https://img.shields.io/badge/last_30_days-4,802-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,802"> <img src="https://img.shields.io/badge/busiest_day-997_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 997 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-309_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 309 of 365">
+  <img src="https://img.shields.io/badge/current_streak-70_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 70 days"> <img src="https://img.shields.io/badge/longest_streak-70_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 70 days"> <img src="https://img.shields.io/badge/last_30_days-4,869-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,869"> <img src="https://img.shields.io/badge/busiest_day-997_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 997 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-310_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 310 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -145,7 +145,7 @@ attached, but they're the bulk of the work.
 ---
 
 <!-- QUOTE:START -->
-> *The only way to go fast is to go well.*
+> *Leave the campground cleaner than you found it.*
 >
 > — **Robert C. Martin**
 <!-- QUOTE:END -->
