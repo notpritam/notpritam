@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-71_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 71 days"> <img src="https://img.shields.io/badge/longest_streak-71_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 71 days"> <img src="https://img.shields.io/badge/last_30_days-4,960-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,960"> <img src="https://img.shields.io/badge/busiest_day-996_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 996 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-311_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 311 of 365">
+  <img src="https://img.shields.io/badge/current_streak-72_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 72 days"> <img src="https://img.shields.io/badge/longest_streak-72_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 72 days"> <img src="https://img.shields.io/badge/last_30_days-4,906-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,906"> <img src="https://img.shields.io/badge/busiest_day-996_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 996 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-312_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 312 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,15 +139,15 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[bb-plugin-waiting](https://github.com/notpritam/bb-plugin-waiting)** | pushed to `main` | 3d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `3d-lounge-upgrade` | 17h ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *One man's crappy software is another man's full-time job.*
+> *An idiot admires complexity, a genius admires simplicity.*
 >
-> — **Jessica Gaston**
+> — **Terry A. Davis**
 <!-- QUOTE:END -->
 
 <sub>Graph, stats and quote refresh themselves every morning via
