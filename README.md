@@ -139,7 +139,7 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `3d-lounge-upgrade` | yesterday |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `3d-lounge-upgrade` | 2d ago |
 <!-- RECENT:END -->
 
 ---
