@@ -140,7 +140,7 @@ attached, but they're the bulk of the work.
 | Repo | What | When |
 |---|---|---|
 | **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 4d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 6d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 7d ago |
 <!-- RECENT:END -->
 
 ---
