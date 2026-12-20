@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-86_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 86 days"> <img src="https://img.shields.io/badge/longest_streak-86_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 86 days"> <img src="https://img.shields.io/badge/last_30_days-4,382-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,382"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-309_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 309 of 365">
+  <img src="https://img.shields.io/badge/current_streak-87_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 87 days"> <img src="https://img.shields.io/badge/longest_streak-87_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 87 days"> <img src="https://img.shields.io/badge/last_30_days-4,426-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,426"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-310_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 310 of 365">
 </p>
 <!-- STATS:END -->
 
