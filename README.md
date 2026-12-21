@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-87_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 87 days"> <img src="https://img.shields.io/badge/longest_streak-87_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 87 days"> <img src="https://img.shields.io/badge/last_30_days-4,426-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,426"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-310_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 310 of 365">
+  <img src="https://img.shields.io/badge/current_streak-88_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 88 days"> <img src="https://img.shields.io/badge/longest_streak-88_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 88 days"> <img src="https://img.shields.io/badge/last_30_days-4,237-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 4,237"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-311_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 311 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,14 +139,14 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 8d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 10d ago |
+| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 9d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 11d ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *Premature optimization is the root of all evil.*
+> *Programming is the art of telling another human what one wants the computer to do.*
 >
 > — **Donald Knuth**
 <!-- QUOTE:END -->
