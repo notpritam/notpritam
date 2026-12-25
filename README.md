@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-91_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 91 days"> <img src="https://img.shields.io/badge/longest_streak-91_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 91 days"> <img src="https://img.shields.io/badge/last_30_days-3,035-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 3,035"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-314_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 314 of 365">
+  <img src="https://img.shields.io/badge/current_streak-91_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 91 days"> <img src="https://img.shields.io/badge/longest_streak-91_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 91 days"> <img src="https://img.shields.io/badge/last_30_days-2,712-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,712"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-314_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 314 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,16 +139,16 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 12d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 14d ago |
+| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 13d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 15d ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *Optimism is an occupational hazard of programming. Feedback is the treatment.*
+> *Any fool can write code that a computer can understand. Good programmers write code that humans can understand.*
 >
-> — **Kent Beck**
+> — **Martin Fowler**
 <!-- QUOTE:END -->
 
 <sub>Graph, stats and quote refresh themselves every morning via
