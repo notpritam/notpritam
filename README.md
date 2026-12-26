@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-92_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 92 days"> <img src="https://img.shields.io/badge/longest_streak-92_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 92 days"> <img src="https://img.shields.io/badge/last_30_days-2,723-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,723"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-315_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 315 of 365">
+  <img src="https://img.shields.io/badge/current_streak-93_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 93 days"> <img src="https://img.shields.io/badge/longest_streak-93_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 93 days"> <img src="https://img.shields.io/badge/last_30_days-2,525-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,525"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-316_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 316 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,16 +139,16 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 13d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 15d ago |
+| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 14d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 16d ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *Any fool can write code that a computer can understand. Good programmers write code that humans can understand.*
+> *The best error message is the one that never shows up.*
 >
-> — **Martin Fowler**
+> — **Thomas Fuchs**
 <!-- QUOTE:END -->
 
 <sub>Graph, stats and quote refresh themselves every morning via
