@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-93_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 93 days"> <img src="https://img.shields.io/badge/longest_streak-93_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 93 days"> <img src="https://img.shields.io/badge/last_30_days-2,535-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,535"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-316_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 316 of 365">
+  <img src="https://img.shields.io/badge/current_streak-94_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 94 days"> <img src="https://img.shields.io/badge/longest_streak-94_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 94 days"> <img src="https://img.shields.io/badge/last_30_days-2,419-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,419"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-311_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 311 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,17 +139,17 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[bb-plugin-local-voice](https://github.com/notpritam/bb-plugin-local-voice)** | pushed to `main` | 11h ago |
-| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 14d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 16d ago |
+| **[bb-plugin-local-voice](https://github.com/notpritam/bb-plugin-local-voice)** | pushed to `main` | yesterday |
+| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 15d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 17d ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *The best error message is the one that never shows up.*
+> *Deleted code is debugged code.*
 >
-> — **Thomas Fuchs**
+> — **Jeff Sickel**
 <!-- QUOTE:END -->
 
 <sub>Graph, stats and quote refresh themselves every morning via
