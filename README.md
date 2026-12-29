@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-95_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 95 days"> <img src="https://img.shields.io/badge/longest_streak-95_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 95 days"> <img src="https://img.shields.io/badge/last_30_days-2,195-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,195"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-312_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 312 of 365">
+  <img src="https://img.shields.io/badge/current_streak-95_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 95 days"> <img src="https://img.shields.io/badge/longest_streak-95_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 95 days"> <img src="https://img.shields.io/badge/last_30_days-1,943-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 1,943"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-312_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 312 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,17 +139,17 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
+| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 8h ago |
 | **[bb-plugin-local-voice](https://github.com/notpritam/bb-plugin-local-voice)** | pushed to `main` | 2d ago |
-| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 16d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 18d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 19d ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *The best code is no code at all.*
+> *Weeks of coding can save you hours of planning.*
 >
-> — **Jeff Atwood**
+> — **Anonymous**
 <!-- QUOTE:END -->
 
 <sub>Graph, stats and quote refresh themselves every morning via
