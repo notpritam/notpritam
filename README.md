@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-96_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 96 days"> <img src="https://img.shields.io/badge/longest_streak-96_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 96 days"> <img src="https://img.shields.io/badge/last_30_days-1,953-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 1,953"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-313_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 313 of 365">
+  <img src="https://img.shields.io/badge/current_streak-96_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 96 days"> <img src="https://img.shields.io/badge/longest_streak-96_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 96 days"> <img src="https://img.shields.io/badge/last_30_days-2,038-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,038"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-313_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 313 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -139,9 +139,9 @@ attached, but they're the bulk of the work.
 <!-- RECENT:START -->
 | Repo | What | When |
 |---|---|---|
-| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 19h ago |
+| **[blog](https://github.com/notpritam/blog)** | pushed to `main` | yesterday |
 | **[bb-plugin-local-voice](https://github.com/notpritam/bb-plugin-local-voice)** | pushed to `main` | 3d ago |
-| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 19d ago |
+| **[4amcasino](https://github.com/notpritam/4amcasino)** | pushed to `main` | 20d ago |
 <!-- RECENT:END -->
 
 ---
