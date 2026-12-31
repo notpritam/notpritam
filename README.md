@@ -127,7 +127,7 @@ generated daily from both calendars, summed day by day:
 
 <!-- STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/current_streak-97_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 97 days"> <img src="https://img.shields.io/badge/longest_streak-97_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 97 days"> <img src="https://img.shields.io/badge/last_30_days-2,057-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,057"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-314_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 314 of 365">
+  <img src="https://img.shields.io/badge/current_streak-98_days-39d353?style=flat-square&labelColor=161b22" alt="current streak: 98 days"> <img src="https://img.shields.io/badge/longest_streak-98_days-26a641?style=flat-square&labelColor=161b22" alt="longest streak: 98 days"> <img src="https://img.shields.io/badge/last_30_days-2,100-006d32?style=flat-square&labelColor=161b22" alt="last 30 days: 2,100"> <img src="https://img.shields.io/badge/busiest_day-991_on_07_Oct-0e4429?style=flat-square&labelColor=161b22" alt="busiest day: 991 on 07 Oct"> <img src="https://img.shields.io/badge/active_days-315_of_365-30363d?style=flat-square&labelColor=161b22" alt="active days: 315 of 365">
 </p>
 <!-- STATS:END -->
 
@@ -140,15 +140,15 @@ attached, but they're the bulk of the work.
 | Repo | What | When |
 |---|---|---|
 | **[blog](https://github.com/notpritam/blog)** | pushed to `main` | 2d ago |
-| **[bb-plugin-local-voice](https://github.com/notpritam/bb-plugin-local-voice)** | pushed to `main` | 4d ago |
+| **[bb-plugin-local-voice](https://github.com/notpritam/bb-plugin-local-voice)** | pushed to `main` | 5d ago |
 <!-- RECENT:END -->
 
 ---
 
 <!-- QUOTE:START -->
-> *There are two hard things in computer science: cache invalidation, naming things, and off-by-one errors.*
+> *First, solve the problem. Then, write the code.*
 >
-> — **Anonymous**
+> — **John Johnson**
 <!-- QUOTE:END -->
 
 <sub>Graph, stats and quote refresh themselves every morning via
